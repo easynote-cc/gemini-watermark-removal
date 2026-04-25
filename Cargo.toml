@@ -30,7 +30,7 @@ cli = ["dep:clap", "dep:rayon"]
 image = "0.25"
 thiserror = "2"
 clap = { version = "4", features = ["derive"], optional = true }
-rayon = { version = "1.10", optional = true }
+rayon = { version = "1.12", optional = true }
 
 [package.metadata.docs.rs]
 all-features = true
